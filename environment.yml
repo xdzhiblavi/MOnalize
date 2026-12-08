@@ -1,0 +1,20 @@
+name: monalize-env
+channels:
+  - mokit
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - openpyxl
+  - scikit-learn
+  - statsmodels
+  - pyscf
+  - mokit
+  - pip
+  - pip:
+    - -r requirements.txt
