@@ -17,24 +17,26 @@ To run the pipeline on the test [Pyridinium Ylides & Nitrostilbenes cyclizations
 <br>
 1. **Install Goodvibes2 from https://github.com/TheorChemGroup/GoodVibes2.git**
 
-2. **Clone the repository:**
+2. **Install Miniconda** from [official website](https://www.anaconda.com/docs/getting-started/concepts/anaconda-or-miniconda)
+
+3. **Clone the repository:**
    ```bash
    git clone https://github.com/xdzhiblavi/MOnalize.git
    cd MOnalize
    ```
 
-3. **Create and activate the Conda environment:**<br>
+4. **Create and activate the Conda environment:**<br>
    This will automatically install all required Conda packages (`mokit`, `pyscf`) and pip dependencies from `requirements.txt`:
    ```bash
    conda env create -f environment.yml
    conda activate monalize-env
    ```
-4. **Navigate to the "data" folder:**
+5. **Navigate to the "data" folder:**
    ```bash
    cd data
    ```
 
-5. **Run with one of three available options:** 
+6. **Run with one of three available options:** 
 
 ### Options
 * `--no_fallback`: Demand data extraction from source files.
@@ -48,5 +50,5 @@ python ../src/effect_seeker.py --no_fallback
 ```
 
 
-To repurpose the pipeline for a different system, make sure to collect source files (currently only ORCA is supported) for all states with varied substituents and .mkl files for the Sufficient Fragment system. Then make necessary changes to the project_configuration.py file. Please refer to `METHODS.md` for details.
+To repurpose the pipeline for a different system, make sure to collect source files (only ORCA is supported) for all states with varied substituents and .fch files for the Sufficient Fragment system. Then make necessary changes to the project_configuration.py file. Please refer to `METHODS.md` for details.
 
