@@ -7,7 +7,7 @@ This is why MOnalize can help explain the energy variance in systems where other
 <p align='center'>
   <img src="assets/test2.png" alt="Alt text for accessibility" width="95%">
   <br>
-  <sub>Figure 1: </sub>
+  <sub>Figure 1: Computational pipeline description. Detailed description is in METHODS.md.</sub>
 </p>
 <br>
 
